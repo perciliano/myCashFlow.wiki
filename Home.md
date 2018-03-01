@@ -1,3 +1,5 @@
+**# myCashFlow Spreadsheet**
+
 Cada vez mais processos e decisões ocorrem de forma automatizada nas empresas ou no cotidiano das pessoas, para reduzir o tempo despendido em uma tarefa e por consequência seus custos. Pensando nisso, criei uma planilha para facilitar meu controle de fluxo de caixa e gostaria de compartilhar com vocês. Espero que gostem, deixem comentários. 😊
 
 Tenho formação em arquitetura de sistemas, integração e automação de processos; então porque não criar algo que simplifique meu controle financeiro, seja prático, portável e ao mesmo tempo possibilite uma análise financeira pessoal.
